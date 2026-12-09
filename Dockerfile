@@ -17,7 +17,7 @@ RUN uv pip install --python /opt/hermes/.venv/bin/python --no-cache -r /tmp/requ
 
 # Go toolchain (lespelos/wep backend/go.mod requires go >= 1.26.3). Copied from the
 # official golang image so Renovate keeps tag + digest current.
-COPY --from=golang:1.27.4@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5 /usr/local/go /usr/local/go
+COPY --from=golang:1.27.5@sha256:6db9523eb7ed8157357b9730693b4f860d7b087b22b3beda68c31f222a90f3c4 /usr/local/go /usr/local/go
 ENV PATH="/usr/local/go/bin:${PATH}"
 RUN go version && uv --version
 

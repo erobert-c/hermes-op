@@ -3,7 +3,7 @@ FROM nousresearch/hermes-agent:v1.0.8@sha256:9e2becbb852d515be0261ae813bffbfc5bd
 LABEL org.opencontainers.image.source="https://github.com/erobert-c/hermes-op" \
       org.opencontainers.image.description="Nous Hermes Agent with the 1Password CLI (op), Claude Code and dev tools (gh, jq, shellcheck, uv, Go)"
 
-COPY --from=1password/op:2.43.0@sha256:8e751969bdf5aa4e809486b1c49f5aff7ef342e0e4eabe7abbfc233c22543524 /usr/local/bin/op /usr/local/bin/op
+COPY --from=1password/op:2.44.0@sha256:c10e5bcacebcfe076103a1346db6844b40951ddefb6c9c74b0f54ef7c0892a53 /usr/local/bin/op /usr/local/bin/op
 
 # uv (Python package manager). Kept in the image so the agent can create project
 # venvs at runtime; also used below to install the Hermes plugin requirements.

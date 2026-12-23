@@ -7,7 +7,7 @@ COPY --from=1password/op:2.44.0@sha256:c10e5bcacebcfe076103a1346db6844b40951ddef
 
 # uv (Python package manager). Kept in the image so the agent can create project
 # venvs at runtime; also used below to install the Hermes plugin requirements.
-COPY --from=ghcr.io/astral-sh/uv:0.13.17@sha256:8378047194bd6f361220fb1a9af9cebb3f348ae967f2c7d5997d47fc3dd64fe9 /uv /uvx /usr/local/bin/
+COPY --from=ghcr.io/astral-sh/uv:0.14.0@sha256:63f073253f2826c7776cfd6072c08003422c4ada0ed87c7edc734ad2358f2c7f /uv /uvx /usr/local/bin/
 
 # Extra Python packages for Hermes plugins, installed into the (sealed) hermes
 # venv at build time so they survive container recreation.
